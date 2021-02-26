@@ -11,3 +11,4 @@ Creating a new release in the github project will start the process to publish a
 4. Publish the release
    * A [github action](https://github.com/dump247/jupiter-db/actions/workflows/publish-mavencentral.yml) is setup to automatically publish the release to Sonatype maven repository when a release is created.
    * If the automated action fails due to an ephemeral issue (e.g. a timeout), it is safe to run it again.
+5. It may take 5 minutes or so for the published release to be visible.
